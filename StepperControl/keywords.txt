@@ -1,0 +1,6 @@
+StepperControl   KEYWORD1
+begin   KEYWORD2
+set_dir    KEYWORD2
+set_next_pos    KEYWORD2
+move    KEYWORD2
+set_pulse    KEYWORD2
